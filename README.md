@@ -8,7 +8,7 @@
 
 ## Skills
 
-<img align='left' src="https://skillicons.dev/icons?i=linux,c,cpp,java,py,git,vim,arduino,raspberrypi,html,css,js&perline=9" width="500">
+<img align='left' src="https://skillicons.dev/icons?i=linux,c,cpp,java,py,git,vim,arduino,raspberrypi,html,css,js&perline=12" width="500">
 
 <br></br>
 <br></br>
