@@ -2,7 +2,7 @@
 
 [![Open Source Love](https://badges.frapsoft.com/os/v1/open-source.png?v=103)](https://github.com/ellerbrock/open-source-badges/)
 - 🎓 Computer Science and Engineering Student @ IST
-- ⚡ My favourite languages are **C/C++**
+- ⚡ My favourite languages are **C, C++ and Rust**
 - ❤️ Open Source Software
 - 🐧 I use arch btw
 
